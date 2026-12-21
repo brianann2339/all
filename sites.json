@@ -1,6 +1,6 @@
 {
   "owner": "brianann2339",
-  "checkedAt": "2026-12-20T05:06:55+00:00",
+  "checkedAt": "2026-12-21T05:44:50+00:00",
   "sites": [
     {
       "repo": "dr_houyuehtseng",
@@ -326,6 +326,19 @@
       "status": 200,
       "sourceTitle": "旅星簿｜日本景點離線探索",
       "sourceDescription": "Offline-friendly Japan Michelin Green Guide attraction explorer"
+    },
+    {
+      "repo": "eu-2027-trip",
+      "repositoryId": 1504250346,
+      "curated": false,
+      "category": "life",
+      "title": "德奧北義冬季行程規劃器 · 2026/12/23–2027/01/06",
+      "description": "2026/12/23–2027/01/06 德奧北義互動式行程・飯店・餐廳自選規劃器",
+      "url": "https://brianann2339.github.io/eu-2027-trip/",
+      "repository": "https://github.com/brianann2339/eu-2027-trip",
+      "status": 200,
+      "sourceTitle": "德奧北義冬季行程規劃器 · 2026/12/23–2027/01/06",
+      "sourceDescription": "2026/12/23–2027/01/06 德奧北義互動式行程・飯店・餐廳自選規劃器"
     },
     {
       "repo": "btch-er-ccc.pages.dev",
